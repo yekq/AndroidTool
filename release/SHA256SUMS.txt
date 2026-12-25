@@ -1,0 +1,2 @@
+b4c1ac1ec88715379db987c94a152d1ad09d60e7e945fe79f6e9317a1f51e2f6  AndroidTool-Windows.zip
+d61b7d0a7c06fabbd4a6988c0e6763d834905529725e7f5af84a280c8f11efd2  AndroidTool.zip

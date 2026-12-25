@@ -1,0 +1,10 @@
+/src/bin/
+/src/obj/
+/samples/
+*.pdb
+*.user
+*.suo
+.vs/
+*.log
+*.tmp
+git_action_log_*.txt
